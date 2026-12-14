@@ -1,5 +1,5 @@
 <h1 align="center">👋 Olá, eu sou o Victor!</h1>
-<h3 align="center">💻 Estudante de Programação | Futuro Software Engineer 🇧🇷</h3>
+<h3 align="center">💻 Estudante de Programação | Software Engineer 🇧🇷</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=500&lines=Desenvolvedor+em+evolu%C3%A7%C3%A3o+%F0%9F%9A%80;Front-end+%2B+Python+%2B+Backend;Transformando+estudo+em+projetos+reais" alt="Typing SVG" />
