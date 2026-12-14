@@ -42,6 +42,8 @@ Sou um estudante de programação apaixonado por tecnologia e desenvolvimento de
 |---|---|
 | 📈 **DevTrack** | Plataforma para organizar estudos e acompanhar a evolução na programação. |
 | 🎵 **Rythmix** | Bot de música para Discord desenvolvido com Python. |
+| 🤖 **[HelpIA](https://github.com/juandev30/HelpAI---Assistente-de-ticket-com-IA-injetada)** | Plataforma de atendimento com tickets e IA (Gemini) que consulta pedidos e base de conhecimento e sabe quando chamar um humano. Painel em tempo real, login com permissões e tema claro/escuro. <br><sub>React · FastAPI · MySQL · WebSocket · Gemini</sub> |
+| 💰 **[FinTrack](https://github.com/juandev30/TrackerFinanceiro)** | Controle financeiro pessoal com dashboard, metas, relatórios em PDF/CSV e insights gerados a partir dos dados reais do usuário. <br><sub>React · TypeScript · FastAPI · PostgreSQL · Docker</sub> |
 
 ---
 
