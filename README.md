@@ -45,6 +45,50 @@ Sou um estudante de programação apaixonado por tecnologia e desenvolvimento de
 | 🤖 **[HelpIA](https://github.com/juandev30/HelpAI---Assistente-de-ticket-com-IA-injetada)** | Plataforma de atendimento com tickets e IA (Gemini) que consulta pedidos e base de conhecimento e sabe quando chamar um humano. Painel em tempo real, login com permissões e tema claro/escuro. <br><sub>React · FastAPI · MySQL · WebSocket · Gemini</sub> |
 | 💰 **[FinTrack](https://github.com/juandev30/TrackerFinanceiro)** | Controle financeiro pessoal com dashboard, metas, relatórios em PDF/CSV e insights gerados a partir dos dados reais do usuário. <br><sub>React · TypeScript · FastAPI · PostgreSQL · Docker</sub> |
 
+### 🖼️ Por dentro dos projetos
+
+<details open>
+<summary><b>🤖 HelpIA</b> — atendimento com tickets e IA</summary>
+<br>
+
+<p align="center"><img src="https://raw.githubusercontent.com/juandev30/HelpAI---Assistente-de-ticket-com-IA-injetada/main/docs/screenshots/dashboard-claro.png" alt="HelpIA — Dashboard" width="100%"></p>
+
+<table>
+<tr>
+<td width="50%"><p align="center"><b>Central de atendimento</b></p><img src="https://raw.githubusercontent.com/juandev30/HelpAI---Assistente-de-ticket-com-IA-injetada/main/docs/screenshots/atendimento-escuro.png" alt="HelpIA — Central de atendimento"></td>
+<td width="50%"><p align="center"><b>Atividade da IA</b></p><img src="https://raw.githubusercontent.com/juandev30/HelpAI---Assistente-de-ticket-com-IA-injetada/main/docs/screenshots/atividade-ia.png" alt="HelpIA — Atividade da IA"></td>
+</tr>
+<tr>
+<td><p align="center"><b>Portal do cliente</b></p><img src="https://raw.githubusercontent.com/juandev30/HelpAI---Assistente-de-ticket-com-IA-injetada/main/docs/screenshots/portal-cliente.png" alt="HelpIA — Portal do cliente"></td>
+<td><p align="center"><b>Desempenho e mapa de calor</b></p><img src="https://raw.githubusercontent.com/juandev30/HelpAI---Assistente-de-ticket-com-IA-injetada/main/docs/screenshots/dashboard-detalhes.png" alt="HelpIA — Desempenho por atendente"></td>
+</tr>
+</table>
+
+<p align="center"><a href="https://github.com/juandev30/HelpAI---Assistente-de-ticket-com-IA-injetada">Ver repositório →</a></p>
+</details>
+
+<details open>
+<summary><b>💰 FinTrack</b> — controle financeiro inteligente</summary>
+<br>
+
+<p align="center"><img src="assets/fintrack-dashboard.png" alt="FinTrack — Dashboard" width="100%"></p>
+
+<table>
+<tr>
+<td width="50%"><p align="center"><b>Transações</b></p><img src="assets/fintrack-transacoes.png" alt="FinTrack — Transações"></td>
+<td width="50%"><p align="center"><b>Metas</b></p><img src="assets/fintrack-metas.png" alt="FinTrack — Metas"></td>
+</tr>
+<tr>
+<td><p align="center"><b>Relatórios</b></p><img src="assets/fintrack-relatorios.png" alt="FinTrack — Relatórios"></td>
+<td><p align="center"><b>Insights</b></p><img src="assets/fintrack-insights.png" alt="FinTrack — Insights"></td>
+</tr>
+</table>
+
+<p align="center"><a href="https://github.com/juandev30/TrackerFinanceiro">Ver repositório →</a></p>
+</details>
+
+<sub>Capturas feitas com dados fictícios de demonstração.</sub>
+
 ---
 
 ### 🎯 Objetivo
